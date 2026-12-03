@@ -29,8 +29,9 @@ timeline and a date check:
   Denmark and France sign a nuclear-deterrence declaration; Norway ousts
   its Nobel Peace Prize chair; Ukraine hits the Taneco refinery in
   Tatarstan; the US cuts a Pakistani lender off from dollar access;
-  Houthi debris injures 4 in Riyadh; 100+ feared dead as a migrant boat
-  sinks off Mauritania; Gambia votes with marbles; India votes to expand
+  Houthi debris injures 4 in Riyadh; 224 dead as a migrant boat sinks
+  off Mauritania; November is the first month ever above 2C (2.05C over
+  pre-industrial); Gambia votes with marbles; India votes to expand
   Parliament to 850 seats; Kim ends his first state visit to China;
   Canada's export-permit system goes offline after an AI cyberattack;
   Google launches Gemini 4 Live; Snowflake jumps 10% while Salesforce
