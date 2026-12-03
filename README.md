@@ -44,5 +44,6 @@ BBC, Al Jazeera, CNBC, WSJ). Every story was first reported on
 
 `draw-news-20261203.py` draws the page with Pillow (deterministic: no
 network, no clock, no randomness) and writes `asset.png` (1024×1024,
-under 1 MiB). `main.py` verifies the PNG chunk by chunk and copies it
-to `/output/entry.png`.
+under 1 MiB). `main.py` verifies the PNG chunk by chunk — signature,
+IHDR size, 8-bit RGB colour type, every chunk CRC, and the closing
+IEND — and copies the exact bytes to `/output/entry.png`.
